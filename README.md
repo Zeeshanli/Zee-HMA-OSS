@@ -35,6 +35,10 @@
 - [Português](README_pt.md)
 - [Français](README_fr.md)
 
+## Project Handover
+
+For project setup, build instructions, upstream update workflow, and package identifiers, see [PROJECT_HANDOVER.md](PROJECT_HANDOVER.md).
+
 ## About this module
 
 Although it's bad practice to detect the installation of specific apps, not every app using root provides random package name support. In this case, if apps related to root (such as Fake Location and Storage Isolation) are detected, it is tantamount to detecting that the device is rooted.
