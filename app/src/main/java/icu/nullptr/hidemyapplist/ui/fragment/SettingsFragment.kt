@@ -44,12 +44,12 @@ import icu.nullptr.hidemyapplist.util.PackageHelper.findEnabledAppComponent
 import icu.nullptr.hidemyapplist.util.SuUtils
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
-import org.frknkrc44.hma_oss.BuildConfig
-import org.frknkrc44.hma_oss.R
-import org.frknkrc44.hma_oss.databinding.FragmentSettingsBinding
-import org.frknkrc44.hma_oss.ui.activity.MainActivity
-import org.frknkrc44.hma_oss.ui.fragment.AppSettingsV2FragmentArgs
-import org.frknkrc44.hma_oss.ui.preference.AppIconPreference
+import com.zee.hma.BuildConfig
+import com.zee.hma.R
+import com.zee.hma.databinding.FragmentSettingsBinding
+import com.zee.hma.ui.activity.MainActivity
+import com.zee.hma.ui.fragment.AppSettingsV2FragmentArgs
+import com.zee.hma.ui.preference.AppIconPreference
 import java.util.Locale
 
 class SettingsFragment : Fragment(R.layout.fragment_settings), PreferenceFragmentCompat.OnPreferenceStartFragmentCallback {

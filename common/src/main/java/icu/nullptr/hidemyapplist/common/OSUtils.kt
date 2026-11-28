@@ -4,7 +4,7 @@ import android.content.Context
 import android.os.Build
 import android.os.SystemProperties
 import icu.nullptr.hidemyapplist.common.Utils.isPackageAvailable
-import org.frknkrc44.hma_oss.common.BuildConfig
+import com.zee.hma.common.BuildConfig
 
 object OSUtils {
     private val PACKAGES_TO_CHECK = listOf(

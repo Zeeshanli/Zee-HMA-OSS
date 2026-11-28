@@ -15,10 +15,10 @@ import icu.nullptr.hidemyapplist.ui.util.applyPageWindowInsets
 import icu.nullptr.hidemyapplist.ui.util.navController
 import icu.nullptr.hidemyapplist.ui.util.navigate
 import icu.nullptr.hidemyapplist.ui.util.setupToolbar
-import org.frknkrc44.hma_oss.R
-import org.frknkrc44.hma_oss.databinding.FragmentTemplateManageBinding
-import org.frknkrc44.hma_oss.ui.fragment.SettingsTemplateConfFragmentArgs
-import org.frknkrc44.hma_oss.ui.util.JsonConfigUtils.toTargetSettingList
+import com.zee.hma.R
+import com.zee.hma.databinding.FragmentTemplateManageBinding
+import com.zee.hma.ui.fragment.SettingsTemplateConfFragmentArgs
+import com.zee.hma.ui.util.JsonConfigUtils.toTargetSettingList
 
 class TemplateManageFragment : Fragment(R.layout.fragment_template_manage) {
 

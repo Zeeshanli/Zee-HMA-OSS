@@ -23,8 +23,8 @@ import androidx.fragment.app.Fragment
 import androidx.fragment.app.FragmentTransaction
 import androidx.navigation.NavOptions
 import androidx.navigation.fragment.NavHostFragment
-import org.frknkrc44.hma_oss.R
-import org.frknkrc44.hma_oss.ui.activity.MainActivity
+import com.zee.hma.R
+import com.zee.hma.ui.activity.MainActivity
 
 val Fragment.navController get() = NavHostFragment.findNavController(this)
 

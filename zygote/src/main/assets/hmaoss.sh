@@ -9,7 +9,7 @@ set -e
 # INFO: This script is utilized so that when HMA-OSS is disabled, it still can clean up its
 #         module.prop, making it not have traces of its old status.
 
-MODDIR=/data/adb/modules/hma_oss_zygisk
+MODDIR=/data/adb/modules/zee_hma_zygisk
 ACTION="$MODDIR/action.sh"
 ACTION_BAK="$MODDIR/action.sh.bak"
 DISABLE="$MODDIR/disable"

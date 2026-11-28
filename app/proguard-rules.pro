@@ -5,6 +5,6 @@
 }
 
 -keep,allowoptimization class * extends androidx.preference.PreferenceFragmentCompat
--keepclassmembers class org.frknkrc44.hma_oss.databinding.**  {
+-keepclassmembers class com.zee.hma.databinding.**  {
     public <methods>;
 }

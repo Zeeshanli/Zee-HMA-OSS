@@ -21,9 +21,9 @@ import icu.nullptr.hidemyapplist.ui.util.registerOnBackCallback
 import icu.nullptr.hidemyapplist.ui.util.setupToolbar
 import icu.nullptr.hidemyapplist.util.PackageHelper
 import kotlinx.coroutines.launch
-import org.frknkrc44.hma_oss.R
-import org.frknkrc44.hma_oss.databinding.FragmentAppSelectBinding
-import org.frknkrc44.hma_oss.ui.fragment.AppPresetFragment
+import com.zee.hma.R
+import com.zee.hma.databinding.FragmentAppSelectBinding
+import com.zee.hma.ui.fragment.AppPresetFragment
 
 abstract class AppSelectFragment : Fragment(R.layout.fragment_app_select) {
 

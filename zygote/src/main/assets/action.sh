@@ -1,8 +1,8 @@
 #!/system/bin/sh
 
 MODDIR="${0%/*}"
-PKG=org.frknkrc44.hma_oss
-ACTIVITY=org.frknkrc44.hma_oss.ui.activity.MainActivity
+PKG=com.zee.hma
+ACTIVITY=com.zee.hma.ui.activity.MainActivity
 APK_FILE="$MODDIR/manager.apk"
 
 # reload module status first (regardless of launch outcome)

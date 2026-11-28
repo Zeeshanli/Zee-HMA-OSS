@@ -99,7 +99,7 @@ extra["configVerCode"] = configVerCode
 val minBackupVerCode = 65
 extra["minBackupVerCode"] = minBackupVerCode
 
-val appPackageName = "org.frknkrc44.hma_oss"
+val appPackageName = "com.zee.hma"
 extra["appPackageName"] = appPackageName
 
 val localBuild = localProperties.getProperty("localBuild", "false") == "true"

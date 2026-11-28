@@ -1,7 +1,7 @@
 package icu.nullptr.hidemyapplist.data
 
-import org.frknkrc44.hma_oss.BuildConfig
-import org.frknkrc44.hma_oss.R
+import com.zee.hma.BuildConfig
+import com.zee.hma.R
 
 object AppConstants {
     const val COMPONENT_NAME_DEFAULT         = "${BuildConfig.APPLICATION_ID}.MainActivityLauncher"
